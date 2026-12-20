@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autodiamond",
+  "version": "2.0.0",
+  "name": "AutoDiamond",
+  "description": "Auto-mines diamond ore, safe mode, pickup log, animated menu.",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.alexey.autodiamond.AutoDiamondClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
